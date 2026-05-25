@@ -1,0 +1,13 @@
+# Dependencies (Crucial to ignore)
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+
+# Local env files
+.env*.local
+
+# System files
+.DS_Store
+Thumbs.db
